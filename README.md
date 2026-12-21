@@ -4,6 +4,8 @@
 ![rank](https://make.fun/badge/predicted-crypto-race-02/Bradestudio/predicted-crypto-race-02/rank.svg)
 ![reward](https://make.fun/badge/predicted-crypto-race-02/Bradestudio/predicted-crypto-race-02/reward.svg)
 
+Entry for [predicted-crypto-race-02 on make.fun](https://make.fun/bounty/predicted-crypto-race-02).
+
 A live crypto trading bot for the make.fun predicted-crypto-race-02 window,
 scored on annualized MPPM(gamma=10). Gamma 10 punishes variance hard, so the
 desk is built to be boring and steady rather than lucky:
