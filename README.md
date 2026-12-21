@@ -13,7 +13,7 @@ desk is built to be boring and steady rather than lucky:
 - **Exposure**: max 8% of equity per symbol, 24% total, scaled in 3 tranches
   20 minutes apart while the trend holds.
 - **Exits**: -2% stop, +1.5% take-profit, trend-break exit.
-- **Probe**: if nothing trends for 3 hours, a 3% position in the strongest
+- **Probe**: if nothing trends for 90 minutes, a 3% position in the strongest
   relative-strength symbol (stop -1.5%) keeps the desk participating.
 - **Deadline discipline**: no new entries after 19:30 UTC, fully flattened
   at 20:30 UTC, 45 minutes before the 21:15 UTC lock.

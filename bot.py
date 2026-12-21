@@ -11,7 +11,7 @@ variance hard ((gamma/2)*sigma^2), so this desk is built to be boring:
   which also spreads fill timing instead of betting on one print.
 - Hard exits: -2% stop from average entry, +1.5% take-profit, trend
   break (EMA9 < EMA21) exits in 2 tranches.
-- If nothing trends for 3 hours, a 3% probe goes into the strongest
+- If nothing trends for 90 minutes, a 3% probe goes into the strongest
   relative-strength symbol (stop -1.5%) so the desk still participates;
   it is cut the moment a real trend appears elsewhere or it stops out.
 - No new entries after 19:30 UTC on race day; everything is flattened
@@ -45,7 +45,7 @@ STOP_PCT = 0.02
 TAKE_PCT = 0.015
 PROBE_FRAC = 0.03
 PROBE_STOP = 0.015
-PROBE_AFTER_SEC = 3 * 3600
+PROBE_AFTER_SEC = 90 * 60
 POLL_SEC = 300
 NO_ENTRY_AFTER = "2026-12-22T19:30:00+00:00"
 FLATTEN_AT = "2026-12-22T20:30:00+00:00"
